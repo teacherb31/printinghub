@@ -1,0 +1,28 @@
+export const translations = {
+  en: {
+    tagline: "Upload today, pick up with confidence.",
+    upload: "Upload print file",
+    customer: "Customer",
+    admin: "Admin",
+    receipt: "Receipt",
+    submit: "Submit order",
+    estimate: "Estimated total",
+    success: "Your order was submitted successfully.",
+    tracking: "Track order",
+    proof: "Proof of payment",
+    instructions: "Print instructions",
+  },
+  zh: {
+    tagline: "今天上傳，安心取件。",
+    upload: "上傳列印檔案",
+    customer: "顧客",
+    admin: "管理員",
+    receipt: "收據",
+    submit: "送出訂單",
+    estimate: "預估總額",
+    success: "您的訂單已成功送出。",
+    tracking: "查詢訂單",
+    proof: "付款證明",
+    instructions: "列印說明",
+  },
+};

@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 230, 109, 0.35), transparent 28rem),
+    radial-gradient(circle at 80% 20%, rgba(103, 212, 192, 0.32), transparent 24rem),
+    #fff9ed;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(93, 95, 239, 0.26), transparent 28rem),
+    radial-gradient(circle at 80% 20%, rgba(103, 212, 192, 0.18), transparent 24rem),
+    #151925;
+}
+
+@layer components {
+  .app-card {
+    @apply rounded-3xl border border-white/70 bg-white/85 p-5 shadow-soft backdrop-blur dark:border-white/10 dark:bg-toner/85;
+  }
+
+  .field {
+    @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-aqua focus:ring-4 focus:ring-aqua/20 dark:border-white/10 dark:bg-slate-900 dark:text-white;
+  }
+
+  .label {
+    @apply text-sm font-semibold text-slate-700 dark:text-slate-200;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-toner px-5 py-3 text-sm font-bold text-white shadow-lg shadow-toner/20 transition hover:-translate-y-0.5 hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-aqua dark:text-toner dark:hover:bg-teal-200;
+  }
+
+  .button-soft {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:border-aqua hover:text-toner dark:border-white/10 dark:bg-slate-900 dark:text-slate-100;
+  }
+
+  .chip {
+    @apply rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-bold text-slate-600 dark:border-white/10 dark:bg-slate-900 dark:text-slate-200;
+  }
+}
